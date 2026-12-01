@@ -1,0 +1,8 @@
+{
+  "versionCode": 10900,
+  "versionName": "1.9.0",
+  "apkUrl": "https://github.com/himanshukr2245/krono-releases/releases/latest/download/Krono.apk",
+  "exeUrl": "https://github.com/himanshukr2245/krono-releases/releases/latest/download/Krono.exe",
+  "changelog": "Krono v1.9.0: Version Studio (v1-v10 branches, Compare Studio, Recovery Center), Plan Studio (Normal | Plan modes & safe Timeline promotion), Export Studio (MD, TXT, Ceramic Card PNG/ZIP), opaque Canvas discriminator safety, Outline & Related Timeline inspectors, Escape-dismissible Reading Focus, and persisted Export presets.",
+  "releaseDate": "2026-11-30"
+}
