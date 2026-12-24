@@ -1,8 +1,8 @@
 {
-  "versionCode": 20300,
-  "versionName": "2.3.0",
+  "versionCode": 20400,
+  "versionName": "2.4.0",
   "apkUrl": "https://github.com/himanshukr2245/krono-releases/releases/latest/download/Krono.apk",
   "exeUrl": "https://github.com/himanshukr2245/krono-releases/releases/latest/download/Krono.exe",
-  "changelog": "Unified live-rendered editor (Lock/Unlock), guaranteed keyboard hide, per-note zoom, 4-state Save, slim header, underline",
-  "releaseDate": "2026-12-23"
+  "changelog": "Per-item local-only sync toggles, daily sync usage counter, reversible Windows .md Open With toggle, DiagnosticLog rotation test fix",
+  "releaseDate": "2026-12-24"
 }
